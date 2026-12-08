@@ -3,7 +3,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const joke =
-  "The office plant died, so facilities replaced it with a photo of a plant and closed the ticket as resolved.";
+  "The office plant died, so facilities replaced it with a photo of a plant, marked the ticket resolved, and billed us for the frame.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", joke, "utf8");
